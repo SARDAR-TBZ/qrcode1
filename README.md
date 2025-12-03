@@ -1,2 +1,2 @@
-# qrcode
+# hi this is my first python project
 
